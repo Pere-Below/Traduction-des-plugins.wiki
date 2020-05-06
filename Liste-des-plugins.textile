@@ -1,0 +1,17 @@
+Salut,
+Je vous offres les plugins que j'ai traduis en français pendant mon temps libre !
+Les codes couleurs sont en général en &3 comme préfixe et les messages en &7.
+
+* "Plugin PlayerInformation":https://www.spigotmc.org/resources/mp-player-information.75665/
+"Traduction en français":https://discordapp.com/channels/701061017765150740/701061018473726064/702140609200390254
+
+* "Plugin TradeSystem":https://www.spigotmc.org/resources/trade-system-custom-layouts.58434/
+"Traduction en français":https://discordapp.com/channels/701061017765150740/701061018473726064/702141200244801627
+
+* "SpawnerPickaxe":https://www.spigotmc.org/resources/spawnerpickaxe-1-8-1-15.39043/
+"Traduction en français":https://discordapp.com/channels/701061017765150740/701061018473726064/702141205068120074
+
+
+
+Je ne traduis pas vos plugins à la demande.
+
