@@ -11,7 +11,6 @@ Les codes couleurs sont en général en &3 comme préfixe et les messages en &7.
 * "SpawnerPickaxe":https://www.spigotmc.org/resources/spawnerpickaxe-1-8-1-15.39043/
 "Traduction en français":https://discordapp.com/channels/701061017765150740/701061018473726064/702141205068120074
 
-
-
-Je ne traduis pas vos plugins à la demande.
+* "DKCoins":https://www.spigotmc.org/resources/dkcoins-coinsystem-mysql-sqlite-mongodb-json-german-english.39159/
+"Traduction en français":https://discordapp.com/channels/701061017765150740/701061018473726064/708616348405727253
 
